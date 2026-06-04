@@ -1,4 +1,5 @@
- #include <iostream>
+//calculate no ways for taking n steps if you are allowed to move 1 or 2 step at a time
+#include <iostream>
 using namespace std;
 class Solution
 {
